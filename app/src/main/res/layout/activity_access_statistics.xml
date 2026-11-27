@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="#F1F5FA" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="通行统计与导出" android:textSize="23sp" android:textStyle="bold" android:textColor="#153752" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:text="统计仅包含本手机已保存的记录。开门指令回执不等于门已实际打开；陌生人告警单独计数。旧版本记录保留原值。"
+            android:textColor="#596C7C" android:textSize="14sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="日期范围" android:layout_marginTop="16dp" />
+        <Spinner android:id="@+id/sp_report_period" android:layout_width="match_parent" android:layout_height="48dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="事件类型" />
+        <Spinner android:id="@+id/sp_report_method" android:layout_width="match_parent" android:layout_height="48dp" />
+        <EditText android:id="@+id/et_report_keyword" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="输入姓名关键词，可留空" android:inputType="text" android:maxLines="1" android:minHeight="48dp" />
+        <Button android:id="@+id/btn_report_apply" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="应用筛选并刷新" />
+        <TextView android:id="@+id/tv_report_summary" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="16dp" android:background="#FFFFFF" android:text="正在统计…" android:textSize="17sp" android:textColor="#243746" android:lineSpacingExtra="6dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="近 7 天开门趋势  按当前筛选结果统计" android:textStyle="bold" android:textColor="#153752" />
+        <LinearLayout android:id="@+id/report_chart" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <Button android:id="@+id/btn_report_export" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="导出当前结果 CSV" />
+        <Button android:id="@+id/btn_report_logs" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="查看与管理全部记录" />
+        <TextView android:id="@+id/tv_report_empty" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="暂无记录" android:textColor="#596C7C" android:layout_marginTop="12dp" />
+        <TextView android:id="@+id/tv_report_preview" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:textColor="#243746" android:textSize="15sp" android:textIsSelectable="true" />
+        <Button android:id="@+id/btn_report_back" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="返回首页" />
+    </LinearLayout>
+</ScrollView>

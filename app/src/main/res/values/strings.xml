@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Maixcam AI门禁</string>
+
+    <!-- 通用 -->
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="register_new_account">注册新账号</string>
+    <string name="logout">退出登录</string>
+    <string name="connected">● 设备已连接</string>
+    <string name="disconnected">● 设备未连接</string>
+    <string name="reconnect">重连</string>
+
+    <!-- 主页卡片 -->
+    <string name="live_camera">实时监控</string>
+    <string name="access_logs">开门记录</string>
+    <string name="visitor_manage">人脸管理</string>
+    <string name="light_control">灯光控制</string>
+    <string name="scene_settings">场景设置</string>
+    <string name="system_settings">系统设置</string>
+
+    <!-- 实时监控 -->
+    <string name="waiting_recognition">等待识别…</string>
+    <string name="unlock_door">一键开门</string>
+
+    <!-- 人脸录入 -->
+    <string name="enter_name">请输入姓名</string>
+    <string name="capture_face">录入人脸</string>
+    <string name="add_face">添加人脸</string>
+
+    <!-- 灯光控制 -->
+    <string name="light_on">开灯 (白光)</string>
+    <string name="light_off">关灯</string>
+    <string name="reading_mode">阅读模式</string>
+    <string name="party_mode">派对模式</string>
+    <string name="custom_color">自定义颜色</string>
+    <string name="apply_color">应用颜色</string>
+    <string name="red">红色</string>
+    <string name="green">绿色</string>
+    <string name="blue">蓝色</string>
+    <string name="color_preview">RGB(%1$d, %2$d, %3$d)</string>
+
+    <!-- 场景设置 -->
+    <string name="smart_linkage">智能联动规则</string>
+    <string name="auto_unlock">识别到熟人自动开门</string>
+    <string name="stranger_alert">陌生人告警</string>
+
+    <!-- 设置 -->
+    <string name="device_settings">设备连接设置</string>
+    <string name="device_ip">设备IP地址</string>
+    <string name="socket_port">Socket端口</string>
+    <string name="rtsp_port">RTSP端口</string>
+    <string name="save_settings">保存设置</string>
+    <string name="test_connection">测试连接</string>
+</resources>

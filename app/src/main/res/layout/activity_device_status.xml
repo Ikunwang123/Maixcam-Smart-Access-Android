@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F1F5FA" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="设备状态与连接诊断" android:textSize="23sp" android:textStyle="bold" android:textColor="#153752" />
+        <TextView android:id="@+id/tv_device_connection" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="等待设备状态" android:textSize="18sp" android:textColor="#1B6253" />
+        <TextView android:id="@+id/tv_device_details" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:padding="16dp" android:background="#FFFFFF"
+            android:text="尚未获取状态" android:textSize="16sp" android:textColor="#243746" android:lineSpacingExtra="9dp" android:textIsSelectable="true" />
+        <TextView android:id="@+id/tv_device_diagnostic" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="请保持 MaixCAM 程序运行" android:textSize="14sp" android:textColor="#596C7C" />
+        <Button android:id="@+id/btn_status_refresh" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="立即刷新状态" />
+        <Button android:id="@+id/btn_status_reconnect" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="重新连接设备" />
+        <Button android:id="@+id/btn_status_settings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="修改设备 IP 和端口" />
+        <Button android:id="@+id/btn_status_back" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="返回首页" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+// 将验证构建产物放在临时目录，避免旧 Gradle 在中文路径运行测试的类加载问题。
+allprojects {
+    if (name == 'app') {
+        buildDir = new File(System.getProperty('java.io.tmpdir'), 'maixcam-validation-build')
+    }
+}

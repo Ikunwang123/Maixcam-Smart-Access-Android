@@ -1,0 +1,36 @@
+# Android Studio and Gradle local state
+.idea/
+*.iml
+.gradle/
+.kotlin/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+Thumbs.db
+
+# Generated artifacts and local backups
+/backups/
+/交付文件/
+*.apk
+*.aab
+*.apks
+*.zip
+*.log
+__pycache__/
+*.py[cod]
+
+# Local credentials, records, face features and models
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+faces.bin
+*.cvimodel
